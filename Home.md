@@ -1,1 +1,49 @@
-Welcome to the DockerSecurityPlayground wiki!
+Welcome!
+This is the home page of Docker Security Playground Wiki.
+
+**What is Docker Security Playground?**
+
+Docker Security Playground is a micro services-based framework used to create virtualization network-security scenarios.
+This application allows you to test your hacking skills on a controlled environment. It provides a lot of scenarios and solutions to help you learn about offensive and defensive strategies.
+
+DSP is supported by highly qualified experts working in the field of Network Security since years. 
+
+Look at [[Introduction|Introduction]] for more information.
+
+**Installation**
+
+The operating system recommended for DSP is Kali Linux, a Debian-derived Linux distribution designed for digital forensics and penetration testing. You can download the latest version at this link : https://www.kali.org/downloads/
+
+[[Installation guide|Installation Guide]]
+
+VIDEO : https://www.youtube.com/watch?v=CYoPk_woC9A&t=1s
+
+**User guide**
+
+Here the [[User Guide|User Guide]] to learn how to use the application.
+
+Look at [[Docker Wrapper Image|Docker Wrapper Image]] standard if you want to create new docker images.
+
+Look at [[Docker Errors Guide|Docker Errors Guide]] to understand errors during lab use.
+
+
+
+**Contribute**
+
+VIDEO : https://www.youtube.com/watch?v=k_SvGEIBKjA
+
+**Developer Guide**
+
+[[DSP Design|DSP Design]]
+
+[[DSP Implementation|DSP Implementation]]
+
+**Youtube Channel**
+
+https://www.youtube.com/channel/UCkmz_sagT7_kxSdmttDWg9A
+
+**FAQ and common questions**
+
+
+
+
