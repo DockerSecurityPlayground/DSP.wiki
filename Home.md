@@ -16,7 +16,7 @@ The operating system recommended for DSP is Kali Linux, a Debian-derived Linux d
 
 [[Installation guide|Installation Guide]]
 
-VIDEO : https://www.youtube.com/watch?v=CYoPk_woC9A&t=1s
+VIDEO : https://www.youtube.com/watch?v=FMy-UWKh11Q&fbclid=IwAR0nwFY1PpfSRzFVg9g9_CGK6P87lvjV49dDWhtQ8cSDadI1w0SPwIXfPdA
 
 **User guide**
 
