@@ -1,62 +1,78 @@
+The following tutorial is tested for the latest Kali Linux distributions and also for Ubuntu with a small change. It will soon be provided a bash script that automatize the installation of the dependencies.
+
 **1 - Clone Docker Security Playground from GitHub**
 
 If you haven't installed Git, open a shell and type  : _sudo apt-get install git_
 
-Clone DSP repository with : _git clone https://github.com/giper45/DockerSecurityPlayground.git_
+Clone DSP repository with : 
+
+`git clone https://github.com/giper45/DockerSecurityPlayground.git`
 
 A repository with DSP has now been created in your main folder ( root/DockerSecurityPlayground )
 
 **2 - Install prerequisites libraries**
 
-_sudo apt install nodejs_
+The installation of nodejs differs for Kali Linux and Ubuntu
 
-_sudo apt install docker.io_
+**Kali Linux** : 
 
-_sudo apt install npm_
+    sudo apt install nodejs
 
-If you are on Kali Linux you may already have g++ installed and build-essentials, so the following cmd may be useless.
+**Ubuntu** :
 
-_sudo apt install g++_
+    curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+    apt-get install -y nodejs
+    apt-get install -y build-essential
 
-_sudo apt-get update_
+Install Docker and NPM
 
-_sudo apt-get install build-essential_
+`sudo apt install docker.io`
+
+`sudo apt install npm`
+
+Make sure that you already have g++ installed and build-essentials.
+
+`sudo apt install g++`
+
+`sudo apt-get update`
+
+`sudo apt-get install build-essential`
 
 **3 - Install Docker Compose and mydockerjs API**
 
  Download the Docker Compose binary into the /usr/local/bin directory
 
-_sudo curl -L "https://github.com/docker/compose/releases/download/1.23.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose_
+`sudo curl -L "https://github.com/docker/compose/releases/download/1.23.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
 
 Apply executable permissions to the Compose binary
 
-_sudo chmod +x /usr/local/bin/docker-compose_
+`sudo chmod +x /usr/local/bin/docker-compose`
 
 Download mydockerjs API, a javascript utility library for docker and docker-compose, it provides a simple javascript wrapper in order to execute docker commands and an api in order to use Docker with a node server.
 
-_npm install --save mydockerjs_
+`npm install --save mydockerjs`
 
 **4 - Install NPM libraries and start**
 
 Go in DSP directory
 
-_cd DockerSecurityPlayground_
+`cd DockerSecurityPlayground`
 
 Open a shell and install the packages required with npm
 
-_npm install express_
+`npm install express`
 
-_npm install body-parser_
+`npm install body-parser`
 
-_npm install update_
+`npm install update`
 
-_npm run update_
+`npm run update`
 
-_npm install ws_
+`npm install ws`
 
 The following cmd will start the application :
 
-_npm start_
+`npm start`
 
 DSP is running on your machine. Now open any browser and go to http://localhost:8080 to be sure all went well.
 
@@ -66,28 +82,28 @@ This last section shows how to add a docker repo and configure docker to autolau
 
 - Add Docker repo 
 
-_sudo apt-get install -y apt-transport-https ca-certificates_
+`sudo apt-get install -y apt-transport-https ca-certificates`
 
-_sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D_
+`sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D`
 
-_cat > /etc/apt/sources.list.d/docker.list <<'EOF'_
+`cat > /etc/apt/sources.list.d/docker.list <<'EOF'`
 
-_deb https://apt.dockerproject.org/repo debian-stretch main_
+`deb https://apt.dockerproject.org/repo debian-stretch main`
 
-Now close the file created with "cat" typing  : EOF
+Now close the file created with "cat" typing  : EOF . If you have permissions problems with cat, enter in superuser mode with "sudo su"
 
-_sudo apt-get update_
+`sudo apt-get update`
 
 - Configure Docker user group permissions
 
-_sudo groupadd docker_
+`sudo groupadd docker`
 
-_sudo gpasswd -a ${USER} docker_
+`sudo gpasswd -a ${USER} docker`
 
-_sudo service docker restart_
+`sudo service docker restart`
 
 - Set Docker to auto-launch on startup
 
-_sudo systemctl enable docker_
+`sudo systemctl enable docker`
 
 
