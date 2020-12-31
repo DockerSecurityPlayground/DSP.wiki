@@ -21,8 +21,18 @@ In this Dockerfile there is the image’s definition on the top, first instructi
 Then some scripts are loaded in the image: how can DSP expose these scripts to user during image selection in graphic compose-file creation? Labels are used (see actions label below in the image).
 
 Lastly labels are use with Docker Wrapper Image notation, so DSP application can read and interprete them:
-
 [[/images/labels_adduser.png]]
+
+```bash  
+       actions.adduser.command="/adduser.sh" \ 
+       actions.adduser.description="Add a new username : <name> <password> " \ 
+       actions.adduser.args.name.val="user" \
+       actions.adduser.args.name.type="text" \
+       actions.adduser.args.name.rule.pattern="^[a-zA-Z0-9_-]+$" \
+       actions.adduser.args.password.val="password" \
+       actions.adduser.args.password.type="text" \
+       actions.adduser.args.password.rule.pattern="^[a-zA-Z0-9_-]+$" \
+```
 
 - type of image: by using this label DSP can understand which type of image is used by a container, so when you draw it a different icon will be showed ( if a server has been selected a server icon will be showed, if a router has been selected a router icon will be showed, etc.)
 
@@ -51,7 +61,8 @@ As you can see the argument name input in GUI interface becomes the argument nam
 you can see that the script name is the value of the “command” label, the argument names are specific named labels under the “args” label (in this case args.name and args.password). The val is the loaded value through the GUI interface.
 
 An example of “assuder.sh” script that follows this convention is the following:
-``` #!/bin/bash
+```bash
+ #!/bin/bash
 # Author:       giper
 # Email:        g.per45@gmail.com
 # Date:        	 
