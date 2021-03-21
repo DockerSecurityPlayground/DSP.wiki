@@ -74,7 +74,7 @@ The following cmd will start the application :
 
 `npm start`
 
-DSP is running on your machine. Now open any browser and go to http://localhost:8080 to be sure all went well.
+DSP is running on your machine. Now open any browser and go to http://localhost:18181 to be sure all went well.
 
 **5 - Last measures**
 
