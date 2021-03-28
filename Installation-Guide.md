@@ -1,4 +1,4 @@
-The following tutorial is tested for the latest Kali Linux distributions and also for Ubuntu with a small change. It will soon be provided a bash script that automatize the installation of the dependencies.
+The following tutorial is tested for the latest Kali Linux distributions and also for Ubuntu 20.04 LTS. It will soon be provided a bash script that automatize the installation of the dependencies.
 
 **1 - Clone Docker Security Playground from GitHub**
 
@@ -18,7 +18,7 @@ The installation of nodejs differs for Kali Linux and Ubuntu
 
     sudo apt install nodejs
 
-**Ubuntu** :
+**Ubuntu 20.04 LTS** :
 
     curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
     apt-get install -y nodejs
