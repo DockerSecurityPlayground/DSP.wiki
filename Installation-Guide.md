@@ -58,7 +58,7 @@ Go in DSP directory
 
 `cd DockerSecurityPlayground`
 
-Open a shell and install the packages required with npm
+Install the required packages with npm
 
 `npm install express`
 
