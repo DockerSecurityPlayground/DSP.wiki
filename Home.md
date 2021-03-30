@@ -14,9 +14,13 @@ Look at [[Introduction|Introduction]] for more information.
 
 The operating system recommended for DSP is Kali Linux, a Debian-derived Linux distribution designed for digital forensics and penetration testing. You can download the latest version at this link : https://www.kali.org/downloads/
 
-[[Installation guide|Installation Guide]]
+[[Installation guide on Kali Linux and Ubuntu Server 20.04 LTS|Installation Guide]]
 
-VIDEO : https://www.youtube.com/watch?v=FMy-UWKh11Q&fbclid=IwAR0nwFY1PpfSRzFVg9g9_CGK6P87lvjV49dDWhtQ8cSDadI1w0SPwIXfPdA
+A full video guide is also available
+
+https://www.youtube.com/watch?v=FMy-UWKh11Q&fbclid=IwAR0nwFY1PpfSRzFVg9g9_CGK6P87lvjV49dDWhtQ8cSDadI1w0SPwIXfPdA
+
+[[Installation guide on Ubuntu |Installation Guide]]
 
 **User guide**
 
@@ -25,7 +29,6 @@ Here the [[User Guide|User Guide]] to learn how to use the application.
 Look at [[Docker Wrapper Image|Docker Wrapper Image]] standard if you want to create new docker images.
 
 Look at [[Docker Errors Guide|Docker Errors Guide]] to understand errors during lab use.
-
 
 
 **Contribute**
