@@ -1,3 +1,6 @@
+
+<img src="https://i.imgur.com/bFNqB4r.png" width="700">
+
 Welcome!
 This is the home page of Docker Security Playground Wiki.
 
