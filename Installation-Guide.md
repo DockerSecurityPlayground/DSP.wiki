@@ -76,23 +76,6 @@ The following cmd will start the application :
 
 DSP is running on your machine. Now open any browser and go to http://localhost:18181 to be sure all went well.
 
-**5 - Last measures**
-
-This last section shows how to add a docker repo and configure docker to autolaunch on startup (otherwise you will get a socket error when you launch "npm start" since the first time).
-
-- Add Docker repo 
-
-`sudo apt-get install -y apt-transport-https ca-certificates`
-
-`sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D`
-
-`cat > /etc/apt/sources.list.d/docker.list <<'EOF'`
-
-`deb https://apt.dockerproject.org/repo debian-stretch main`
-
-Now close the file created with "cat" typing  : EOF . If you have permissions problems with cat, enter in superuser mode with "sudo su"
-
-`sudo apt-get update`
 
 - Configure Docker user group permissions
 
