@@ -17,14 +17,6 @@ Look at [[Introduction|Introduction]] for more information.
 
 The operating system recommended for DSP is Kali Linux, a Debian-derived Linux distribution designed for digital forensics and penetration testing. You can download the latest version at this link : https://www.kali.org/downloads/
 
-[[Installation guide on Kali Linux and Ubuntu Server 20.04 LTS|Installation Guide]]
-
-[[Installation guide on Ubuntu |Installation Guide Ubuntu]]
-
-A full video guide of the installation on Kali Linux is also available
-
-https://www.youtube.com/watch?v=FMy-UWKh11Q&fbclid=IwAR0nwFY1PpfSRzFVg9g9_CGK6P87lvjV49dDWhtQ8cSDadI1w0SPwIXfPdA
-
 **User guide**
 
 Here the [[User Guide|User Guide]] to learn how to use the application.
